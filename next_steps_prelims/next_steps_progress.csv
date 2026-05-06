@@ -1,0 +1,19 @@
+Dataset,Model,Test AUC,Time (s)
+Tox21,GCN (reference),0.8327,99.7
+Tox21,FCNN (fingerprints),0.7817,8.7
+Tox21,Multi-Modal,0.8059,24.5
+Tox21,ChemBERTa-Frozen,0.7945,20.2
+Tox21,ChemBERTa-FineTune,0.8366,527.2
+Tox21,Full Graphormer,0.8296,264.6
+BBBP,GCN (reference),0.9125,25.7
+BBBP,FCNN (fingerprints),0.9323,3.7
+BBBP,Multi-Modal,0.9469,6.5
+BBBP,ChemBERTa-Frozen,0.9409,5.2
+BBBP,ChemBERTa-FineTune,0.9559,139.7
+BBBP,Full Graphormer,0.9367,81.0
+HIV,GCN (reference),0.7809,327.0
+HIV,FCNN (fingerprints),0.8158,43.3
+HIV,Multi-Modal,0.8073,126.8
+HIV,ChemBERTa-Frozen,0.7929,103.1
+HIV,ChemBERTa-FineTune,0.8098,1869.3
+HIV,Full Graphormer,0.7038,1411.7

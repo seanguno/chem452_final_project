@@ -1,0 +1,61 @@
+Experiment,Model,Seed_idx,AUC
+Train Small → Test Small,GCN,0,0.7931154495925683
+Train Small → Test Small,GCN,1,0.7453359924783829
+Train Small → Test Small,GCN,2,0.7992414155353434
+Train Small → Test Small,GCN,3,0.7804898314716517
+Train Small → Test Small,GCN,4,0.7814149338539801
+Train Small → Test Small,Local Transformer,0,0.771071579995808
+Train Small → Test Small,Local Transformer,1,0.7665304933016793
+Train Small → Test Small,Local Transformer,2,0.7827613244054951
+Train Small → Test Small,Local Transformer,3,0.7877278750134596
+Train Small → Test Small,Local Transformer,4,0.7049869038059287
+Train Small → Test Small,Global Transformer,0,0.7414363781325547
+Train Small → Test Small,Global Transformer,1,0.7368305476902893
+Train Small → Test Small,Global Transformer,2,0.7833191473809968
+Train Small → Test Small,Global Transformer,3,0.7356563448864294
+Train Small → Test Small,Global Transformer,4,0.7533269504768031
+Train Small → Test Large,GCN,0,0.6103024589531824
+Train Small → Test Large,GCN,1,0.62899203415779
+Train Small → Test Large,GCN,2,0.6535813444253281
+Train Small → Test Large,GCN,3,0.6322711865372309
+Train Small → Test Large,GCN,4,0.5611067423696376
+Train Small → Test Large,Local Transformer,0,0.6807346908908283
+Train Small → Test Large,Local Transformer,1,0.6186267450564356
+Train Small → Test Large,Local Transformer,2,0.6232804535642381
+Train Small → Test Large,Local Transformer,3,0.6536705595840664
+Train Small → Test Large,Local Transformer,4,0.5534207074415923
+Train Small → Test Large,Global Transformer,0,0.5854818134363492
+Train Small → Test Large,Global Transformer,1,0.5409979858565005
+Train Small → Test Large,Global Transformer,2,0.5482394646336498
+Train Small → Test Large,Global Transformer,3,0.659863354775804
+Train Small → Test Large,Global Transformer,4,0.5396736025331911
+Train Large → Test Large,GCN,0,0.7906873642103897
+Train Large → Test Large,GCN,1,0.7853444793162181
+Train Large → Test Large,GCN,2,0.8276515807509007
+Train Large → Test Large,GCN,3,0.7654176897403864
+Train Large → Test Large,GCN,4,0.7996649160964419
+Train Large → Test Large,Local Transformer,0,0.8103847494198804
+Train Large → Test Large,Local Transformer,1,0.7951809955932011
+Train Large → Test Large,Local Transformer,2,0.8333295311618535
+Train Large → Test Large,Local Transformer,3,0.7945515581873278
+Train Large → Test Large,Local Transformer,4,0.8003822268994658
+Train Large → Test Large,Global Transformer,0,0.8043744406465908
+Train Large → Test Large,Global Transformer,1,0.7484242100934214
+Train Large → Test Large,Global Transformer,2,0.7992115561148215
+Train Large → Test Large,Global Transformer,3,0.7527551488522889
+Train Large → Test Large,Global Transformer,4,0.7672001487837034
+Train Large → Test Small,GCN,0,0.7128304561609443
+Train Large → Test Small,GCN,1,0.6546373347252182
+Train Large → Test Small,GCN,2,0.7321463997574512
+Train Large → Test Small,GCN,3,0.7245168285279963
+Train Large → Test Small,GCN,4,0.7671550875532436
+Train Large → Test Small,Local Transformer,0,0.7056776440065017
+Train Large → Test Small,Local Transformer,1,0.6870351471651363
+Train Large → Test Small,Local Transformer,2,0.7373489703711461
+Train Large → Test Small,Local Transformer,3,0.7329346187015192
+Train Large → Test Small,Local Transformer,4,0.7642999460281588
+Train Large → Test Small,Global Transformer,0,0.6823365533820098
+Train Large → Test Small,Global Transformer,1,0.7051450024176013
+Train Large → Test Small,Global Transformer,2,0.7119510279113178
+Train Large → Test Small,Global Transformer,3,0.6851162821668709
+Train Large → Test Small,Global Transformer,4,0.7210959729977562

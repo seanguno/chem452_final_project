@@ -1,0 +1,31 @@
+Analysis,Dataset,Model,Condition,Mean AUC,Std,N
+Benchmark,Tox21,GCN,Overall,0.836,0.0148,5
+Benchmark,Tox21,Local Transformer,Overall,0.8271,0.0057,5
+Benchmark,Tox21,Global Transformer,Overall,0.7929,0.0103,5
+Benchmark,BBBP,GCN,Overall,0.9076,0.0245,5
+Benchmark,BBBP,Local Transformer,Overall,0.9021,0.0199,5
+Benchmark,BBBP,Global Transformer,Overall,0.8656,0.0194,5
+Benchmark,HIV,GCN,Overall,0.7885,0.0186,5
+Benchmark,HIV,Local Transformer,Overall,0.78,0.0112,5
+Benchmark,HIV,Global Transformer,Overall,0.7223,0.0159,5
+Size,Tox21,GCN,Small (≤13),0.7609,0.0497,5
+Size,Tox21,Local Transformer,Small (≤13),0.7502,0.0543,5
+Size,Tox21,Global Transformer,Small (≤13),0.6878,0.0547,5
+Size,Tox21,GCN,Med (14-20),0.8442,0.0157,5
+Size,Tox21,Local Transformer,Med (14-20),0.8415,0.0096,5
+Size,Tox21,Global Transformer,Med (14-20),0.7778,0.0368,5
+Size,Tox21,GCN,Large (>20),0.7884,0.0337,5
+Size,Tox21,Local Transformer,Large (>20),0.792,0.03,5
+Size,Tox21,Global Transformer,Large (>20),0.7489,0.0277,5
+Cross-Size,Tox21,GCN,Train Small → Test Small,0.7799,0.0209,5
+Cross-Size,Tox21,Local Transformer,Train Small → Test Small,0.7626,0.0333,5
+Cross-Size,Tox21,Global Transformer,Train Small → Test Small,0.7501,0.0198,5
+Cross-Size,Tox21,GCN,Train Small → Test Large,0.6173,0.0349,5
+Cross-Size,Tox21,Local Transformer,Train Small → Test Large,0.6259,0.0477,5
+Cross-Size,Tox21,Global Transformer,Train Small → Test Large,0.5749,0.0511,5
+Cross-Size,Tox21,GCN,Train Large → Test Large,0.7938,0.0227,5
+Cross-Size,Tox21,Local Transformer,Train Large → Test Large,0.8068,0.0161,5
+Cross-Size,Tox21,Global Transformer,Train Large → Test Large,0.7744,0.026,5
+Cross-Size,Tox21,GCN,Train Large → Test Small,0.7183,0.0409,5
+Cross-Size,Tox21,Local Transformer,Train Large → Test Small,0.7255,0.0299,5
+Cross-Size,Tox21,Global Transformer,Train Large → Test Small,0.7011,0.0169,5

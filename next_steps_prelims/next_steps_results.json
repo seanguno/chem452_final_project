@@ -1,0 +1,110 @@
+[
+  {
+    "Dataset": "Tox21",
+    "Model": "GCN (reference)",
+    "Test AUC": 0.8327,
+    "Time (s)": 99.7
+  },
+  {
+    "Dataset": "Tox21",
+    "Model": "FCNN (fingerprints)",
+    "Test AUC": 0.7817,
+    "Time (s)": 8.7
+  },
+  {
+    "Dataset": "Tox21",
+    "Model": "Multi-Modal",
+    "Test AUC": 0.8059,
+    "Time (s)": 24.5
+  },
+  {
+    "Dataset": "Tox21",
+    "Model": "ChemBERTa-Frozen",
+    "Test AUC": 0.7945,
+    "Time (s)": 20.2
+  },
+  {
+    "Dataset": "Tox21",
+    "Model": "ChemBERTa-FineTune",
+    "Test AUC": 0.8366,
+    "Time (s)": 527.2
+  },
+  {
+    "Dataset": "Tox21",
+    "Model": "Full Graphormer",
+    "Test AUC": 0.8296,
+    "Time (s)": 264.6
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "GCN (reference)",
+    "Test AUC": 0.9125,
+    "Time (s)": 25.7
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "FCNN (fingerprints)",
+    "Test AUC": 0.9323,
+    "Time (s)": 3.7
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "Multi-Modal",
+    "Test AUC": 0.9469,
+    "Time (s)": 6.5
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "ChemBERTa-Frozen",
+    "Test AUC": 0.9409,
+    "Time (s)": 5.2
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "ChemBERTa-FineTune",
+    "Test AUC": 0.9559,
+    "Time (s)": 139.7
+  },
+  {
+    "Dataset": "BBBP",
+    "Model": "Full Graphormer",
+    "Test AUC": 0.9367,
+    "Time (s)": 81.0
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "GCN (reference)",
+    "Test AUC": 0.7809,
+    "Time (s)": 327.0
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "FCNN (fingerprints)",
+    "Test AUC": 0.8158,
+    "Time (s)": 43.3
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "Multi-Modal",
+    "Test AUC": 0.8073,
+    "Time (s)": 126.8
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "ChemBERTa-Frozen",
+    "Test AUC": 0.7929,
+    "Time (s)": 103.1
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "ChemBERTa-FineTune",
+    "Test AUC": 0.8098,
+    "Time (s)": 1869.3
+  },
+  {
+    "Dataset": "HIV",
+    "Model": "Full Graphormer",
+    "Test AUC": 0.7038,
+    "Time (s)": 1411.7
+  }
+]
